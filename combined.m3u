@@ -99,12 +99,15 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartTV; Linux; Tizen 6.0)
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-id="solovjinypomiot" tvg-logo="https://epg.iptvx.one/picons/solovjinypomiot.png", Соловьев Live
-http://192.168.0.10:6878/ace/getstream?id=9d11eca503b840ebe7f9bb2c9b985c6709b2e131
+https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-id="dozhd" tvg-logo="https://epg.iptvx.one/picons/dozhd.png", Дождь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-id="echotv24" tvg-logo="https://epg.iptvx.one/picons/echotv24.png", Эхо ТВ 24
 http://192.168.0.10:6878/ace/getstream?id=4fb00f28efc646e7813b8232202b71ca0a69a3f5
+#EXTINF:-1 group-title="Информационные" tvg-id="tass" tvg-logo="https://epg.iptvx.one/picons/tass.png", ТАСС
+https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
+
 
 #EXTINF:-1 group-title="Спорт" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png",Матч ТВ HD
 http://192.168.0.10:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
