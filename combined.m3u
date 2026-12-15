@@ -102,7 +102,7 @@ http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
 https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
 #EXTINF:-1 group-title="Информационные" tvg-id="dozhd" tvg-logo="https://epg.iptvx.one/picons/dozhd.png", Дождь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+http://192.168.0.10:6878/ace/getstream?id=4b91bbf01a5574583e7e4af5b258de3e454d83e4
 #EXTINF:-1 group-title="Информационные" tvg-id="echotv24" tvg-logo="https://epg.iptvx.one/picons/echotv24.png", Эхо ТВ 24
 http://192.168.0.10:6878/ace/getstream?id=4fb00f28efc646e7813b8232202b71ca0a69a3f5
 #EXTINF:-1 group-title="Информационные", ТАСС
@@ -112,8 +112,10 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.
 
 #EXTINF:-1 group-title="Спорт" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png",Матч ТВ HD
 http://192.168.0.10:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер
+#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер (МКП)
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер
+http://192.168.0.10:6878/ace/getstream?id=9532342728a8c48eeb4a849211bc2d6c6bcf9479
 #EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер HD
 http://192.168.0.10:6878/ace/getstream?id=4b7c5f21b435d79c823e47572655a9c157a3ba12
 #EXTINF:-1 group-title="Спорт" tvg-id="match-football1" tvg-logo="https://iptvx.one/picons/match-football1.png",Матч! Футбол 1 HD
