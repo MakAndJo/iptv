@@ -68,118 +68,110 @@ http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m
 #EXTINF:-1 group-title="Региональные" tvg-chno="22" tvg-id="tvoya-tumen" tvg-logo="https://epg.iptvx.one/picons/tvoya-tumen.png", TVОЯ ТЮМЕНЬ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8?version=2
-#EXTINF:-1 group-title="Региональные" tvg-chno="23" tvg-id="tnv-planeta" tvg-logo="https://epg.iptvx.one/picons/tnv.png", ТНВ-Планета
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_TNV/variant.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-chno="24" tvg-id="bst" tvg-logo="https://epg.iptvx.one/picons/bst.png",БСТ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_BST/variant.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-chno="25", Тобольское время
+#EXTINF:-1 group-title="Региональные" tvg-chno="23", Тобольское время
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-chno="26" tvg-id="ural24" tvg-logo="https://iptvx.one/picons/ural24.png", Урал 24
+#EXTINF:-1 group-title="Региональные" tvg-chno="24" tvg-id="ural24" tvg-logo="https://iptvx.one/picons/ural24.png", Урал 24
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/track_101_4e9e7e3b/chunklist.m3u8
-#EXTINF:-1 group-title="Региональные" tvg-chno="27" tvg-id="yugra" tvg-logo="https://iptvx.one/picons/yugra.png", Югра
+#EXTINF:-1 group-title="Региональные" tvg-chno="25" tvg-id="yugra" tvg-logo="https://iptvx.one/picons/yugra.png", Югра
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 
-#EXTINF:-1 group-title="Информационные" tvg-id="360-podmoskovie" tvg-logo="https://iptvx.one/picons/360-podmoskovie.png", 360°
+#EXTINF:-1 group-title="Информационные" tvg-chno="26" tvg-id="360-podmoskovie" tvg-logo="https://iptvx.one/picons/360-podmoskovie.png", 360°
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="360-news" tvg-logo="https://iptvx.one/picons/360-news.png", 360° Новости
+#EXTINF:-1 group-title="Информационные" tvg-chno="27" tvg-id="360-news" tvg-logo="https://iptvx.one/picons/360-news.png", 360° Новости
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="vmeste-rf" tvg-logo="https://epg.iptvx.one/picons/vmeste-rf.png", Вместе-РФ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartTV; Linux; Tizen 6.0)
+#EXTINF:-1 group-title="Информационные" tvg-chno="28" tvg-id="vmeste-rf" tvg-logo="https://epg.iptvx.one/picons/vmeste-rf.png", Вместе-РФ
 http://192.168.0.10:6878/ace/getstream?id=123795284dcaf8140fe43415187356bdafd2a50d
-#EXTINF:-1 group-title="Информационные" tvg-id="izvestia" tvg-logo="https://epg.iptvx.one/picons/izvestia.png", Известия
+#EXTINF:-1 group-title="Информационные" tvg-chno="29" tvg-id="izvestia" tvg-logo="https://epg.iptvx.one/picons/izvestia.png", Известия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartTV; Linux; Tizen 6.0)
 https://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png", Мир 24 HD
+#EXTINF:-1 group-title="Информационные" tvg-chno="30" tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png", Мир 24 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartTV; Linux; Tizen 6.0)
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png", РБК
+#EXTINF:-1 group-title="Информационные" tvg-chno="31" tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png", РБК
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (SmartTV; Linux; Tizen 6.0)
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="solovjinypomiot" tvg-logo="https://epg.iptvx.one/picons/solovjinypomiot.png", Соловьев Live
+#EXTINF:-1 group-title="Информационные" tvg-chno="32" tvg-id="solovjinypomiot" tvg-logo="https://epg.iptvx.one/picons/solovjinypomiot.png", Соловьев Live
 https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
-#EXTINF:-1 group-title="Информационные" tvg-id="dozhd" tvg-logo="https://epg.iptvx.one/picons/dozhd.png", Дождь
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
+#EXTINF:-1 group-title="Информационные" tvg-chno="33" tvg-id="dozhd" tvg-logo="https://epg.iptvx.one/picons/dozhd.png", Дождь
 http://192.168.0.10:6878/ace/getstream?id=4b91bbf01a5574583e7e4af5b258de3e454d83e4
-#EXTINF:-1 group-title="Информационные" tvg-id="echotv24" tvg-logo="https://epg.iptvx.one/picons/echotv24.png", Эхо ТВ 24
+#EXTINF:-1 group-title="Информационные" tvg-chno="34" tvg-id="echotv24" tvg-logo="https://epg.iptvx.one/picons/echotv24.png", Эхо ТВ 24
 http://192.168.0.10:6878/ace/getstream?id=4fb00f28efc646e7813b8232202b71ca0a69a3f5
-#EXTINF:-1 group-title="Информационные", ТАСС
+#EXTINF:-1 group-title="Информационные" tvg-chno="35" tvg-id="tass" tvg-logo="https://smotret.tv/images/tass.webp", ТАСС
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
 
 
-#EXTINF:-1 group-title="Спорт" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png",Матч ТВ HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="40" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png",Матч ТВ HD
 http://192.168.0.10:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер (МКП)
+#EXTINF:-1 group-title="Спорт" tvg-chno="41" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер (МКП)
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
-#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер
+#EXTINF:-1 group-title="Спорт" tvg-chno="42" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер
 http://192.168.0.10:6878/ace/getstream?id=9532342728a8c48eeb4a849211bc2d6c6bcf9479
-#EXTINF:-1 group-title="Спорт" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="43" tvg-id="match-premier" tvg-logo="https://iptvx.one/picons/match-premier.png",Матч! Премьер HD
 http://192.168.0.10:6878/ace/getstream?id=4b7c5f21b435d79c823e47572655a9c157a3ba12
-#EXTINF:-1 group-title="Спорт" tvg-id="match-football1" tvg-logo="https://iptvx.one/picons/match-football1.png",Матч! Футбол 1 HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="44" tvg-id="match-football1" tvg-logo="https://iptvx.one/picons/match-football1.png",Матч! Футбол 1 HD
 http://192.168.0.10:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 group-title="Спорт" tvg-id="match-football2" tvg-logo="https://iptvx.one/picons/match-football2.png",Матч! Футбол 2 HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="45" tvg-id="match-football2" tvg-logo="https://iptvx.one/picons/match-football2.png",Матч! Футбол 2 HD
 http://192.168.0.10:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 group-title="Спорт" tvg-id="match-football3" tvg-logo="https://iptvx.one/picons/match-football3.png",Матч! Футбол 3 HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="46" tvg-id="match-football3" tvg-logo="https://iptvx.one/picons/match-football3.png",Матч! Футбол 3 HD
 http://192.168.0.10:6878/ace/getstream?id=b6baa046075d82da300fc1b16de96067a8b9540e
-#EXTINF:-1 group-title="Спорт" tvg-id="match-igra" tvg-logo="https://iptvx.one/picons/match-igra.png",Матч! Игра HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="47" tvg-id="match-igra" tvg-logo="https://iptvx.one/picons/match-igra.png",Матч! Игра HD
 http://192.168.0.10:6878/ace/getstream?id=762e1d11f7d07029f316c6f61b8ef73289c6673c
-#EXTINF:-1 group-title="Спорт" tvg-id="match-arena" tvg-logo="https://iptvx.one/picons/match-arena.png",Матч! Арена HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="48" tvg-id="match-arena" tvg-logo="https://iptvx.one/picons/match-arena.png",Матч! Арена HD
 http://192.168.0.10:6878/ace/getstream?id=a1d67cb505881b2b5bc58ce2af367e5e6d26cab5
-#EXTINF:-1 group-title="Спорт" tvg-id="match-nash-sport" tvg-logo="https://iptvx.one/picons/match-nash-sport.png",Матч! Страна
+#EXTINF:-1 group-title="Спорт" tvg-chno="49" tvg-id="match-nash-sport" tvg-logo="https://iptvx.one/picons/match-nash-sport.png",Матч! Страна
 http://192.168.0.10:6878/ace/getstream?id=ef9c77bd94783448b8edb552109f5f15b2bd82d1
-#EXTINF:-1 group-title="Спорт" tvg-id="football-ru" tvg-logo="https://iptvx.one/picons/football-ru.png",Футбол HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="50" tvg-id="football-ru" tvg-logo="https://iptvx.one/picons/football-ru.png",Футбол HD
 http://192.168.0.10:6878/ace/getstream?id=fce354f24fe26ca527e2c38b14eb7b0c81f756dd
-#EXTINF:-1 group-title="Спорт" tvg-id="start" tvg-logo="https://iptvx.one/picons/start.png",Старт
+#EXTINF:-1 group-title="Спорт" tvg-chno="51" tvg-id="start" tvg-logo="https://iptvx.one/picons/start.png",Старт
 http://192.168.0.10:6878/ace/getstream?id=4b129146077c1e357e4ab341448b9fb629f939dc
-#EXTINF:-1 group-title="Спорт" tvg-id="kxl" tvg-logo="https://iptvx.one/picons/kxl.png",КХЛ ТВ
+#EXTINF:-1 group-title="Спорт" tvg-chno="52" tvg-id="kxl" tvg-logo="https://iptvx.one/picons/kxl.png",КХЛ ТВ
 http://192.168.0.10:6878/ace/getstream?id=aa6c193b9de1e6b6277e3075299fdeea925e2dc0
-#EXTINF:-1 group-title="Спорт" tvg-id="kxl-hd" tvg-logo="https://iptvx.one/picons/kxl-hd.png",KHL Prime HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="53" tvg-id="kxl-hd" tvg-logo="https://iptvx.one/picons/kxl-hd.png",KHL Prime HD
 http://192.168.0.10:6878/ace/getstream?id=dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b
-#EXTINF:-1 group-title="Спорт" tvg-id="xokkejny" tvg-logo="https://iptvx.one/picons/xokkejny.png",Хоккейный HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="54" tvg-id="xokkejny" tvg-logo="https://iptvx.one/picons/xokkejny.png",Хоккейный HD
 http://192.168.0.10:6878/ace/getstream?id=99f0646986e9266836dd79047dedecb04e243857
-#EXTINF:-1 group-title="Спорт" tvg-id="footbolny" tvg-logo="https://iptvx.one/picons/footbolny.png",Футбольный HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="55" tvg-id="footbolny" tvg-logo="https://iptvx.one/picons/footbolny.png",Футбольный HD
 http://192.168.0.10:6878/ace/getstream?id=92f8939c7bff6bcb7e6da39379bb3d7a6a76693f
-#EXTINF:-1 group-title="Спорт" tvg-id="sportivny" tvg-logo="https://iptvx.one/picons/sportivny.png",Спортивный
+#EXTINF:-1 group-title="Спорт" tvg-chno="56" tvg-id="sportivny" tvg-logo="https://iptvx.one/picons/sportivny.png",Спортивный
 http://192.168.0.10:6878/ace/getstream?id=8410d89a5767b250cd752381672aeb5fbe2240d3
-#EXTINF:-1 group-title="Спорт" tvg-id="viasat-sport" tvg-logo="https://iptvx.one/picons/viasat-sport.png",VIASAT SPORT HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="57" tvg-id="viasat-sport" tvg-logo="https://iptvx.one/picons/viasat-sport.png",VIASAT SPORT HD
 http://192.168.0.10:6878/ace/getstream?id=dec96c86080c26ddf667ea90adfb513a40007a0b
-#EXTINF:-1 group-title="Спорт" tvg-id="eurosport1" tvg-logo="https://iptvx.one/picons/eurosport1.png",Eurosport 1 HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="58" tvg-id="eurosport1" tvg-logo="https://iptvx.one/picons/eurosport1.png",Eurosport 1 HD
 http://192.168.0.10:6878/ace/getstream?id=1b0bc4d4dcd609d3c092712e721392b199f50a62
-#EXTINF:-1 group-title="Спорт" tvg-id="eurosport2" tvg-logo="https://iptvx.one/picons/eurosport2.png",Eurosport 2 HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="59" tvg-id="eurosport2" tvg-logo="https://iptvx.one/picons/eurosport2.png",Eurosport 2 HD
 http://192.168.0.10:6878/ace/getstream?id=6176281b9c46a5621a0e88524f8dc621f173b8e0
-#EXTINF:-1 group-title="Спорт" tvg-id="setanta-sports" tvg-logo="https://iptvx.one/picons/setanta-sports.png",Setanta Live 1
+#EXTINF:-1 group-title="Спорт" tvg-chno="60" tvg-id="setanta-sports" tvg-logo="https://iptvx.one/picons/setanta-sports.png",Setanta Live 1
 http://192.168.0.10:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
-#EXTINF:-1 group-title="Спорт" tvg-id="setanta-sports-plus" tvg-logo="https://iptvx.one/picons/setanta-sports-plus.png",Setanta Live 2
+#EXTINF:-1 group-title="Спорт" tvg-chno="61" tvg-id="setanta-sports-plus" tvg-logo="https://iptvx.one/picons/setanta-sports-plus.png",Setanta Live 2
 http://192.168.0.10:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 group-title="Спорт" tvg-id="ufc" tvg-logo="https://iptvx.one/picons/ufc.png",UFC HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="62" tvg-id="ufc" tvg-logo="https://iptvx.one/picons/ufc.png",UFC HD
 http://192.168.0.10:6878/ace/getstream?id=d2374e2375a4275738e0dbed2f47d0114ad1cb64
-#EXTINF:-1 group-title="Спорт" tvg-id="match-boets" tvg-logo="https://iptvx.one/picons/match-boets.png",Матч! Боец HD
+#EXTINF:-1 group-title="Спорт" tvg-chno="63" tvg-id="match-boets" tvg-logo="https://iptvx.one/picons/match-boets.png",Матч! Боец HD
 http://192.168.0.10:6878/ace/getstream?id=822654b2c0db24d1de149cb21fdd44a3b968fbfa
-#EXTINF:-1 group-title="Спорт" tvg-id="extreme-sports" tvg-logo="https://iptvx.one/picons/extreme-sports.png",Extreme Sports
+#EXTINF:-1 group-title="Спорт" tvg-chno="64" tvg-id="extreme-sports" tvg-logo="https://iptvx.one/picons/extreme-sports.png",Extreme Sports
 http://192.168.0.10:6878/ace/getstream?id=73ff07648e367efebd94636047b07625f664a082
 
-#EXTINF:-1 group-title="Развлекательные" tvg-id="2na2-pl2" tvg-logo="https://epg.iptvx.one/picons/2na2-pl2.png", 2x2 (+2)
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="70" tvg-id="2na2-pl2" tvg-logo="https://epg.iptvx.one/picons/2na2-pl2.png", 2x2 (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="sts-love" tvg-logo="https://epg.iptvx.one/picons/sts-love.png", СТС Love
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="71" tvg-id="sts-love" tvg-logo="https://epg.iptvx.one/picons/sts-love.png", СТС Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="super-pl2" tvg-logo="https://epg.iptvx.one/picons/super-pl2.png", Супер (+2)
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="72" tvg-id="super-pl2" tvg-logo="https://epg.iptvx.one/picons/super-pl2.png", Супер (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="tnt4-pl2" tvg-logo="https://epg.iptvx.one/picons/tnt4-pl2.png", ТНТ4 (+2)
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="73" tvg-id="tnt4-pl2" tvg-logo="https://epg.iptvx.one/picons/tnt4-pl2.png", ТНТ4 (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png", Че!
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="74" tvg-id="che" tvg-logo="https://epg.iptvx.one/picons/che.png", Че!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="yu-pl2" tvg-logo="https://epg.iptvx.one/picons/yu-pl2.png", Ю ТВ (+2)
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="75" tvg-id="yu-pl2" tvg-logo="https://epg.iptvx.one/picons/yu-pl2.png", Ю ТВ (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
-#EXTINF:-1 group-title="Развлекательные" tvg-id="solnce" tvg-logo="https://epg.iptvx.one/picons/solnce.png", Солнце
+#EXTINF:-1 group-title="Развлекательные" tvg-chno="76" tvg-id="solnce" tvg-logo="https://epg.iptvx.one/picons/solnce.png", Солнце
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (AndroidTV) Chrome/43.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
 
